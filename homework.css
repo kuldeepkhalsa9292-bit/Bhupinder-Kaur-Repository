@@ -1,0 +1,25 @@
+#Navigation{
+    display: fixed;
+    text-align: center;
+    background-color: rgb(106, 189, 217);
+    color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100px;
+    margin-top: 0%;
+}
+#heading{
+    text-align: center;
+    justify-content: center;
+
+    padding-top: 100px;
+    background-color: rgb(216, 87, 36);
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin-left: 0px;
+}
